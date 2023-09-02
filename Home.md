@@ -2,6 +2,7 @@
 sphinx-quickstart on Thu Sep  2 09:41:50 2021.
 You can adapt this file completely to your liking, but it should at least
 contain the root ``toctree`` directive. -->
+
 # Package package
 
 # Something
@@ -11,7 +12,6 @@ An example package.
 This package is an empty cookiecutter package example. Enjoy!
 
 # Indices and tables
-
 
 * [Index](genindex.md)
 * [Module Index](py-modindex.md)
